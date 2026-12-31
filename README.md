@@ -32,6 +32,12 @@ Built with screen reader users in mind, Battery Notifier helps users stay inform
 - Last tested NVDA version: 2026.3.2
 - Repository: [github.com/rbmendozaPH/BatteryNotifier](https://github.com/rbmendozaPH/BatteryNotifier)
 
+### License
+
+Battery Notifier is released under the GNU General Public License (GPL). You can read the full license text here: [GNU General Public License, version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
+
+This license lets you use, share, and change the software. It also says that the software comes with no warranty.
+
 ### Author
 
 Developed and maintained by **Robert Mendoza**.
